@@ -93,3 +93,7 @@ console.log(`Generated privacy-policy.html (v${privacy.version}) and terms.html 
 const deletion = JSON.parse(readFileSync('deletion.json', 'utf8'));
 writeFileSync('delete-account.html', renderDocument(deletion));
 console.log('Generated delete-account.html');
+
+const support = JSON.parse(readFileSync('support.json', 'utf8'));
+writeFileSync('support.html', renderDocument(support));
+console.log(`Generated support.html (v${support.version})`);

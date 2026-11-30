@@ -1,0 +1,159 @@
+{
+  "title": "Support",
+  "version": "1.0",
+  "effectiveDate": "30 November 2026",
+  "intro": "CalorieKitchen is an offline-first calorie and macro tracker for the UK, with barcode scanning and optional AI photo logging. This page explains how to get help and answers the questions we are asked most often. If you cannot find your answer here, email us.",
+  "sections": [
+    {
+      "title": "1. What CalorieKitchen does",
+      "blocks": [
+        {
+          "type": "bullet",
+          "title": "Free core tracking",
+          "text": "A food diary, a built-in catalogue of 25,000+ UK supermarket foods, barcode scanning, custom foods, meal templates, water and weight tracking, exercise logging with optional Health Connect import, a weekly summary, and Google sign-in for free cloud sync. Guest mode works with no account at all."
+        },
+        {
+          "type": "bullet",
+          "title": "Optional AI plans",
+          "text": "Paid plans add AI photo meal scanning, AI Fridge Scan, AI insights and ad removal. The diary, barcode scanning, cloud sync and weekly summary are never paywalled."
+        },
+        {
+          "type": "bullet",
+          "title": "Offline by design",
+          "text": "Logging, search of the built-in catalogue, barcode scanning of catalogue products, meal templates and progress all work without a connection. AI scans, cloud sync and barcode lookups that fall back to Open Food Facts need one."
+        }
+      ]
+    },
+    {
+      "title": "2. Contact support",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "Email us at caloriekitchenapp@gmail.com. The same address is in the app under Settings → Support & Feedback → Contact support."
+        },
+        {
+          "type": "mailto",
+          "text": "caloriekitchenapp@gmail.com",
+          "email": "caloriekitchenapp@gmail.com"
+        },
+        {
+          "type": "para",
+          "text": "We are a small, independent developer, so support is handled by email only — there is no live chat or phone line. We aim to reply within 2 working days (Monday to Friday). Data-protection requests (access, correction, erasure or objection) are answered within one month, as required by UK GDPR; we will explain any permitted extension."
+        }
+      ]
+    },
+    {
+      "title": "3. What to include in your email",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "The more of this you include, the faster we can help:"
+        },
+        {
+          "type": "bullet",
+          "title": "Device",
+          "text": "Your Android device model and Android version (Settings → About phone)."
+        },
+        {
+          "type": "bullet",
+          "title": "App version",
+          "text": "The CalorieKitchen version shown in the app under Settings → About → Version."
+        },
+        {
+          "type": "bullet",
+          "title": "What happened",
+          "text": "What you were doing, what you expected, and any error message you saw. A screenshot helps if the problem is visual."
+        },
+        {
+          "type": "bullet",
+          "title": "When",
+          "text": "The date and approximate time it happened."
+        },
+        {
+          "type": "bullet",
+          "title": "Subscription issues",
+          "text": "The Google Play account email used to subscribe (not your password) and the plan name (Ad-Free, Bronze, Silver or Gold)."
+        },
+        {
+          "type": "bullet",
+          "title": "Data requests",
+          "text": "The Google email address you used to sign in to CalorieKitchen."
+        },
+        {
+          "type": "para",
+          "text": "Never send us your password, Google verification codes, card or bank details, full medical records or your RevenueCat ID as proof of ownership. We will never ask you for those, and we may ask for limited additional information to verify an account before acting on a data request."
+        }
+      ]
+    },
+    {
+      "title": "4. Frequently asked questions",
+      "blocks": [
+        {
+          "type": "bullet",
+          "title": "Cancelling my subscription",
+          "text": "Subscriptions are managed by Google Play, not inside CalorieKitchen. Open Google Play → tap your profile → Payments & subscriptions → Subscriptions → CalorieKitchen → Cancel subscription. Cancelling stops the next charge and access continues until the end of the period you have paid for. Deleting the app or your CalorieKitchen account does not cancel a subscription. Refunds follow Google Play's policies and your statutory rights."
+        },
+        {
+          "type": "bullet",
+          "title": "Deleting my account and data",
+          "text": "In the app: Settings → Delete account & data. The request starts a 7-day cooling-off period, and you can cancel it while it is pending. If you cannot open the app (or have uninstalled it), use the web deletion page linked below. Guest data is stored only on your device, so clearing app storage or uninstalling removes it. Deleting your account does not cancel a Google Play subscription."
+        },
+        {
+          "type": "bullet",
+          "title": "Restoring a purchase",
+          "text": "Sign in with the same Google account you used to subscribe, open Go Premium and tap Restore purchases. Restoring never charges you. If nothing is found, check that Google Play is signed in to the account that owns the subscription (Google Play → Payments & subscriptions → Subscriptions) and try again in a few minutes."
+        },
+        {
+          "type": "bullet",
+          "title": "A food is missing from search",
+          "text": "The built-in catalogue contains 25,000+ UK supermarket products. Search matches names and brands; if a product is not there, you can add it as a custom food with its own nutrition values. Barcode scanning checks the built-in catalogue first and then Open Food Facts for unknown barcodes — an unknown barcode needs a connection."
+        },
+        {
+          "type": "bullet",
+          "title": "Working offline",
+          "text": "Yes for the core diary: logging, search of the built-in catalogue, barcode scanning of catalogue products, meal templates and progress work without a connection. AI photo scans, AI Fridge Scan, AI insights, cloud sync, ads and Open Food Facts barcode lookups need a connection."
+        },
+        {
+          "type": "bullet",
+          "title": "Is my data backed up",
+          "text": "If you use Guest mode, no — your diary is on this device only and is lost if you uninstall the app or clear its storage. If you sign in with Google, your account data, diary, weight logs and lists sync to your account for free, so they can be restored on a new device. Health Connect imports are copied into your diary; the original health data stays in Health Connect and is not affected by deleting CalorieKitchen."
+        },
+        {
+          "type": "bullet",
+          "title": "Exporting my data",
+          "text": "Settings → Export my data creates a JSON file and opens your device's share sheet so you can save or send it. This works for Guest mode and signed-in accounts, and is the same download used for data-portability requests."
+        },
+        {
+          "type": "bullet",
+          "title": "Ads on the free version",
+          "text": "The free version is supported by ads, after a short grace period for new users. The Ad-Free plan removes ads, and the Bronze, Silver and Gold plans include ad-free access."
+        },
+        {
+          "type": "bullet",
+          "title": "AI scans and limits",
+          "text": "AI photo scanning and AI Fridge Scan are part of the paid plans and need a connection. They use fair-use daily limits so the feature stays affordable, and a failed scan tells you whether it counted against today's allowance. If a plan is not showing as active after purchase, use Restore purchases before contacting us."
+        }
+      ]
+    },
+    {
+      "title": "5. Legal, privacy and account pages",
+      "blocks": [
+        {
+          "type": "link",
+          "text": "CalorieKitchen Privacy Policy",
+          "url": "privacy-policy.html"
+        },
+        {
+          "type": "link",
+          "text": "CalorieKitchen Terms & Conditions",
+          "url": "terms.html"
+        },
+        {
+          "type": "link",
+          "text": "Request account and data deletion without reinstalling the app",
+          "url": "delete-account.html"
+        }
+      ]
+    }
+  ]
+}
