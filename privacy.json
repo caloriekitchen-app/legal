@@ -1,7 +1,7 @@
 {
   "title": "Privacy Policy",
-  "version": "1.8",
-  "effectiveDate": "17 October 2026",
+  "version": "1.9",
+  "effectiveDate": "30 November 2026",
   "intro": "This Privacy Policy explains how CalorieKitchen (\"we\", \"us\", \"our\") collects, uses, and protects your personal data when you use the CalorieKitchen mobile application (\"App\"). We are committed to protecting your privacy and complying with UK GDPR and the Data Protection Act 2018.",
   "sections": [
     {
@@ -91,7 +91,7 @@
         {
           "type": "bullet",
           "title": "AI insight context",
-          "text": "Recipe requests send fridge ingredient names, dietary preference, goal and recent food-name trends. For eligible subscribers, opening the Progress screen can automatically request an AI observation using aggregated calorie/protein, weight-trend, milestone and exercise/step statistics, including statistics derived from Health Connect imports. The full raw diary and weight history are not sent in that request. Local diary/fridge insight cards do not use a remote AI model."
+          "text": "When an eligible subscriber opens Diary, Progress or Fridge, CalorieKitchen can send relevant information through its backend to Google Gemini. Diary uses logged food names, nutrient totals, dietary preference and daily targets. Progress uses summaries of food intake and weight trends, including trends from imported weigh-ins. Fridge meal ideas use stocked ingredients, quantities, dietary preference, nutrition targets and goal. Choosing personalised shopping suggestions uses food names and frequencies from the last 14 days, stocked foods, dietary preference, targets and goal. Steps, workouts and diary notes are excluded from these requests in this version."
         },
         {
           "type": "bullet",
@@ -136,7 +136,7 @@
         {
           "type": "bullet",
           "title": "Consent (AI features)",
-          "text": "Payment alone is not consent to processing health information. Photo scanning and recipe generation run when requested; eligible progress observations can be requested automatically when the Progress screen opens. These features use the data described in section 2. No free-form chat is offered."
+          "text": "Photo scans and personalised shopping suggestions run when you request them. Eligible subscribers can receive insights automatically when opening Diary, Progress or Fridge. Section 2 describes the data used for each feature."
         }
       ]
     },
@@ -161,7 +161,7 @@
         },
         {
           "type": "para",
-          "text": "AI results are cached to avoid repeated generation. Cache entries older than 30 days are pruned when that account makes an insight request; this is not a guarantee of deletion at exactly 30 days. Food-recognition observations can remain after their person link is removed. Store billing records and provider security/diagnostic records may follow their providers’ retention rules or legal obligations."
+          "text": "The app keeps the latest insight for each feature on your device, scoped to your signed-in account. Signing out clears this data. The backend also caches results. It prunes entries older than 30 days when the account next requests an insight. Food-recognition observations can remain after their person link is removed. Store billing and provider diagnostic records follow their own retention rules."
         }
       ]
     },

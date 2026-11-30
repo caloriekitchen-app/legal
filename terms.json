@@ -1,7 +1,7 @@
 {
   "title": "Terms & Conditions",
-  "version": "1.5",
-  "effectiveDate": "17 October 2026",
+  "version": "1.6",
+  "effectiveDate": "30 November 2026",
   "intro": "Please read these Terms & Conditions (\"Terms\") carefully before using the CalorieKitchen mobile application (\"App\"). By creating an account or continuing as a guest you agree to be bound by these Terms. If you do not agree, do not use the App.",
   "sections": [
     {
@@ -116,7 +116,7 @@
       "blocks": [
         {
           "type": "para",
-          "text": "Silver and Gold subscriptions include AI photo scanning (meal photos and fridge photos). Bronze and Gold subscriptions include AI data insights (recipe suggestions from your fridge, and a weekly progress observation). Using these features means:"
+          "text": "Silver and Gold include meal and fridge photo scanning. Bronze, Silver and Gold include Diary and Progress insights, fridge meal ideas and personalised shopping suggestions."
         },
         {
           "type": "bullet",
@@ -128,7 +128,7 @@
         },
         {
           "type": "bullet",
-          "text": "Recipe generation sends fridge ingredients, dietary preference, goal and recent food-name trends. Eligible progress observations can be requested automatically when you open Progress, using aggregated calorie/protein, weight and exercise/step statistics. Local diary/fridge insight cards do not call a remote AI service."
+          "text": "When an eligible subscriber opens Diary, Progress or Fridge, CalorieKitchen can send relevant information through its backend to Google Gemini. Diary uses logged food names, nutrient totals, dietary preference and daily targets. Progress uses summaries of food intake and weight trends, including trends from imported weigh-ins. Fridge meal ideas use stocked ingredients, quantities, dietary preference, nutrition targets and goal. Choosing personalised shopping suggestions uses food names and frequencies from the last 14 days, stocked foods, dietary preference, targets and goal. Steps, workouts and diary notes are excluded from these requests in this version."
         },
         {
           "type": "bullet",
