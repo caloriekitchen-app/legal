@@ -1,0 +1,25 @@
+{
+  "title": "Calorie Kitchen — local-only pilot data and account deletion instructions",
+  "version": "2.1",
+  "effectiveDate": "2026-12-27",
+  "intro": "Effective date: 2026-12-27. This edition applies only upon distribution to the invited adult local-only pilot tester.",
+  "sections": [
+    {
+      "title": "Additional information",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "Use Account and privacy → Your data on this device to request a local export or erase registered records in your chosen app scope. Local erase is separate from permission withdrawal; it retains minimal anti-recreation information and is not forensic wiping. Other app scopes, device copies and exports you have saved are separate. Clearing app storage or uninstalling may lose local records irreversibly; export anything you want to keep first."
+        },
+        {
+          "type": "para",
+          "text": "Camera frames, selected barcode photos and temporary Health Connect preview readings are not saved as app records. The app does not modify your original photos; these remain managed through Android or their source provider, outside the app’s local export and erase scope. Clear preview removes displayed readings; revoke each Android permission through Settings to prevent access. Original Health Connect records remain in Android Health Connect and source apps; manage or delete those records there. The pilot does not write new records to Health Connect."
+        },
+        {
+          "type": "para",
+          "text": "This release does not create or sync server accounts. If you have an account from an earlier release or separate hosted pilot, email caloriekitchenapp@gmail.com with your account deletion request and relevant sign-in email. Moinul Miah will verify ownership proportionately, respond ordinarily within one month and confirm deletion or explain outstanding cleanup and legitimate retained copies. Do not send passwords, verification codes or unnecessary health details. You do not need to reinstall the app, buy anything, give new health consent or cancel a subscription first. Existing Play subscriptions are managed through Google Play and remain distinct from account deletion."
+        }
+      ]
+    }
+  ]
+}

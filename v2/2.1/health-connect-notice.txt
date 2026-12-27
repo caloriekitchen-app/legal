@@ -1,0 +1,5 @@
+Optional Health Connect preview
+
+I explicitly agree to let Calorie Kitchen read only the Health Connect data types I select and Android permits: today's steps, today's active calories burned and/or the latest weight reading within the last seven days. These health readings are displayed temporarily on this device for wellness context. They are not saved, exported, uploaded, used for advertising or AI, or used to change my calorie target or logged weight. No Health Connect records are written and no background reading or automatic import occurs. I can refuse any type and keep using manual logging.
+
+I can clear the preview, leave it, or withdraw local health permission to stop displaying readings. Clearing does not revoke Android permissions or delete original records. I can revoke each read permission in Android Settings → Health Connect. Original records remain managed by Health Connect and their source app.

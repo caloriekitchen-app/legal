@@ -1,0 +1,13 @@
+Calorie Kitchen — local-only private pilot terms
+
+Effective date: 2026-12-27. This edition applies only upon distribution to the invited adult local-only pilot tester.
+
+Operated by Moinul Miah. Contact caloriekitchenapp@gmail.com. This free private Android pilot is for the invited adult tester only; earlier releases, accounts and existing Play subscriptions are separate.
+
+Calorie Kitchen is a food organisation and general wellness tool, not medical care. It cannot diagnose, treat illness or reliably determine allergy safety. Nutrition estimates, barcode matches and Health Connect readings may be incomplete or inaccurate; check product labels, quantities and appropriate qualified advice. Do not rely on the app in an emergency or as your only health record. Activity preview values do not automatically increase your calorie allowance or change your logged weight or goals.
+
+Local food and health tracking is available. Optional camera barcode scanning, barcode scanning from one photo selected through Android’s picker, and optional read-only Health Connect preview require your choices; camera and Health Connect access require their Android permissions. Manual logging remains available. This release does not sign in to a server, synchronize across devices, offer paid subscriptions, show ads, send data to AI providers or make online food searches. It does not change or cancel earlier app accounts or Play subscriptions.
+
+The offline catalogue contains Open Food Facts data under the Open Database License (https://opendatacommons.org/licenses/odbl/1-0/) and Database Contents License (https://opendatacommons.org/licenses/dbcl/1-0/). Source information: https://world.openfoodfacts.org/data. The exact machine-readable derivative is freely available at https://caloriekitchen-app.github.io/legal/v2/catalogue/calorie-kitchen-uk-catalogue-v6-a58b12de.zip. Your private diary is not contributed to the public database.
+
+This is a test service; defects, outages and loss of unsynchronized records or encryption keys are possible. You can stop testing, refuse or withdraw optional permissions at any time. Data rights are explained in the privacy notice and deletion instructions. Nothing in these terms excludes rights or remedies that cannot lawfully be limited.

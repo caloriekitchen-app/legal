@@ -1,0 +1,1 @@
+Cloud synchronization is not available in this local-only pilot. No diary or progress records are synchronized between devices. No cloud permission may be granted under this edition.
