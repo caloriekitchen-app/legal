@@ -1,0 +1,1 @@
+Optional barcode scanning. Start a camera scan or choose one barcode photo using Android’s photo picker. The bundled ZXing decoder reads retail barcodes on this device; the app reads only the selected image and does not save or upload it or camera frames. Your original photo is unchanged. You can decline camera permission, cancel either method or enter a barcode or food manually.

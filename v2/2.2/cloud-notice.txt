@@ -1,0 +1,1 @@
+Diary and progress cloud synchronization are not available in this account-only connected pilot. Google sign-in and the verified account profile do not authorize cloud health processing. No diary, weight, water, goal or profile measurements are synchronized between devices. No cloud health permission may be granted under this edition.

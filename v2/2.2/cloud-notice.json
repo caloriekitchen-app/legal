@@ -1,0 +1,9 @@
+{
+  "title": "Cloud sync unavailable",
+  "version": "2.2",
+  "effectiveDate": "2026-12-27",
+  "intro": "Diary and progress cloud synchronization are not available in this account-only connected pilot. Google sign-in and the verified account profile do not authorize cloud health processing. No diary, weight, water, goal or profile measurements are synchronized between devices. No cloud health permission may be granted under this edition.",
+  "sections": [],
+  "sourceSha256": "0b38d238905a321bcc4261ee582ba9f9f69904e2f75f63e2dd139214f329416f",
+  "sourceText": "Diary and progress cloud synchronization are not available in this account-only connected pilot. Google sign-in and the verified account profile do not authorize cloud health processing. No diary, weight, water, goal or profile measurements are synchronized between devices. No cloud health permission may be granted under this edition.\n"
+}

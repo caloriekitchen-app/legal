@@ -1,0 +1,9 @@
+{
+  "title": "Barcode photo notice",
+  "version": "2.2",
+  "effectiveDate": "2026-12-27",
+  "intro": "Optional barcode photo scanning. Choose one barcode photo using Android’s photo picker. The app reads only that selected image to find a retail barcode on this device; it does not save or upload the image. Your original photo is unchanged. You can cancel or enter the barcode or food manually. Use an available local photo for offline scanning.",
+  "sections": [],
+  "sourceSha256": "d9ce5cad1f11308fe0041dfa050bbd34bcd281c99cc4c99a3d2a490dc9027ac4",
+  "sourceText": "Optional barcode photo scanning. Choose one barcode photo using Android’s photo picker. The app reads only that selected image to find a retail barcode on this device; it does not save or upload the image. Your original photo is unchanged. You can cancel or enter the barcode or food manually. Use an available local photo for offline scanning.\n"
+}

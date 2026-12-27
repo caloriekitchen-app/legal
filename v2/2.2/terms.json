@@ -1,0 +1,35 @@
+{
+  "title": "Calorie Kitchen — account-only connected private pilot terms",
+  "version": "2.2",
+  "effectiveDate": "2026-12-27",
+  "intro": "Effective date: 2026-12-27. This edition applies only upon distribution to the invited adult account-only connected pilot tester.",
+  "sections": [
+    {
+      "title": "Additional information",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "Operated by Moinul Miah. Contact caloriekitchenapp@gmail.com. This free private Android pilot is for the invited adult tester only; earlier releases, accounts and existing Play subscriptions are separate."
+        },
+        {
+          "type": "para",
+          "text": "Calorie Kitchen is a food organisation and general wellness tool, not medical care. It cannot diagnose, treat illness or reliably determine allergy safety. Nutrition estimates, barcode matches and Health Connect readings may be incomplete or inaccurate; check product labels, quantities and appropriate qualified advice. Do not rely on the app in an emergency or as your only health record. Activity preview values do not automatically increase your calorie allowance or change your logged weight or goals."
+        },
+        {
+          "type": "para",
+          "text": "Local food and health tracking is available. Optional camera barcode scanning, barcode scanning from one photo selected through Android’s picker, and optional read-only Health Connect preview require your choices; camera and Health Connect access require their Android permissions. Manual logging remains available. Optional Google sign-in is available for the invited account and verified profile. Food and health tracking stays on this device; diary and progress cloud synchronization, paid subscriptions, ads, AI and online food searches are unavailable. Guest and account records stay separate; nothing is automatically merged or uploaded. It does not change or cancel earlier app accounts or Play subscriptions."
+        },
+        {
+          "type": "para",
+          "text": "The offline catalogue contains Open Food Facts data under the Open Database License (https://opendatacommons.org/licenses/odbl/1-0/) and Database Contents License (https://opendatacommons.org/licenses/dbcl/1-0/). Source information: https://world.openfoodfacts.org/data. The exact machine-readable derivative is freely available at https://caloriekitchen-app.github.io/legal/v2/catalogue/calorie-kitchen-uk-catalogue-v6-a58b12de.zip. Your private diary is not contributed to the public database."
+        },
+        {
+          "type": "para",
+          "text": "This is a test service; defects, outages and loss of unsynchronized records or encryption keys are possible. You can stop testing, refuse or withdraw optional permissions at any time. Data rights are explained in the privacy notice and deletion instructions. Nothing in these terms excludes rights or remedies that cannot lawfully be limited."
+        }
+      ]
+    }
+  ],
+  "sourceSha256": "8dd2fe18dc4d34e2e26b1df3d8dc4b142c2009e7900a5f7c69652b3fc0d44fbb",
+  "sourceText": "Calorie Kitchen — account-only connected private pilot terms\n\nEffective date: 2026-12-27. This edition applies only upon distribution to the invited adult account-only connected pilot tester.\n\nOperated by Moinul Miah. Contact caloriekitchenapp@gmail.com. This free private Android pilot is for the invited adult tester only; earlier releases, accounts and existing Play subscriptions are separate.\n\nCalorie Kitchen is a food organisation and general wellness tool, not medical care. It cannot diagnose, treat illness or reliably determine allergy safety. Nutrition estimates, barcode matches and Health Connect readings may be incomplete or inaccurate; check product labels, quantities and appropriate qualified advice. Do not rely on the app in an emergency or as your only health record. Activity preview values do not automatically increase your calorie allowance or change your logged weight or goals.\n\nLocal food and health tracking is available. Optional camera barcode scanning, barcode scanning from one photo selected through Android’s picker, and optional read-only Health Connect preview require your choices; camera and Health Connect access require their Android permissions. Manual logging remains available. Optional Google sign-in is available for the invited account and verified profile. Food and health tracking stays on this device; diary and progress cloud synchronization, paid subscriptions, ads, AI and online food searches are unavailable. Guest and account records stay separate; nothing is automatically merged or uploaded. It does not change or cancel earlier app accounts or Play subscriptions.\n\nThe offline catalogue contains Open Food Facts data under the Open Database License (https://opendatacommons.org/licenses/odbl/1-0/) and Database Contents License (https://opendatacommons.org/licenses/dbcl/1-0/). Source information: https://world.openfoodfacts.org/data. The exact machine-readable derivative is freely available at https://caloriekitchen-app.github.io/legal/v2/catalogue/calorie-kitchen-uk-catalogue-v6-a58b12de.zip. Your private diary is not contributed to the public database.\n\nThis is a test service; defects, outages and loss of unsynchronized records or encryption keys are possible. You can stop testing, refuse or withdraw optional permissions at any time. Data rights are explained in the privacy notice and deletion instructions. Nothing in these terms excludes rights or remedies that cannot lawfully be limited.\n"
+}
