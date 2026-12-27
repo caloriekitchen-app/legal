@@ -1,0 +1,25 @@
+{
+  "title": "Calorie Kitchen 2.0 — account and data deletion instructions",
+  "version": "2.0",
+  "effectiveDate": "2026-12-27",
+  "intro": "Effective date: 27 December 2026. These instructions apply to the invited 2.0 pilot upon distribution. To request account deletion, use Account and privacy in Calorie Kitchen 2.0. The request pauses normal account processing and cloud synchronization. While it remains pending and before irreversible erasure begins, you can cancel it in the app. An accepted request is not confirmation that all copies have been deleted. We verify the account, stop further processing, remove relevant active cloud records and verified authentication access through the reviewed deletion procedure, and confirm the outcome or explain outstanding cleanup and applicable retention.",
+  "sections": [
+    {
+      "title": "Additional information",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "If you cannot sign in or use the app, email caloriekitchenapp@gmail.com with subject Calorie Kitchen 2.0 account deletion request and the email address associated with your account. Do not send passwords, verification codes or health records. Moinul Miah will verify ownership proportionately and respond ordinarily within one month. You do not need to reinstall the app or agree to health processing, buy anything or cancel a subscription first."
+        },
+        {
+          "type": "para",
+          "text": "You may separately request selective permanent cloud progress erasure through the same support contact. That removes active cloud progress records and blocks their automatic re-upload without deleting your diary or device copies. Withdrawing progress or diary sync permission is not deletion. Device-scope export and local erasure are also separate. Local erasure removes registered app records and retains minimal anti-recreation metadata; it is not forensic wiping and does not erase other device scopes, cloud copies or backups. Copies you exported yourself remain under your control."
+        },
+        {
+          "type": "para",
+          "text": "Minimal consent/erasure evidence, justified security/legal records and restricted encrypted recovery copies may remain temporarily where necessary. The rotating encrypted recovery target, once verified and in operation, is at most seven recent daily and four weekly copies, each expiring no later than 30 days after creation. We explain the relevant retention, last affected backup expiry and outstanding steps in the deletion outcome. The target does not promise that every provider copy disappears within 30 days. Recovery must not reintroduce erased accounts or restore withdrawn permissions. Earlier app accounts and any existing Play subscription are separate; contact support for legacy account rights and manage subscriptions through Google Play."
+        }
+      ]
+    }
+  ]
+}

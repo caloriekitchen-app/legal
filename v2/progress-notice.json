@@ -1,0 +1,17 @@
+{
+  "title": "Optional progress cloud synchronization",
+  "version": "2.0",
+  "effectiveDate": "2026-12-27",
+  "intro": "I explicitly agree to send the weight readings, water intake and goal records, profile and calorie/goal settings I choose to record in my signed-in account, together with their changes, corrections, undo history and deletion/conflict records, to Calorie Kitchen's fresh Supabase London service so those progress records can synchronize between my signed-in devices. This information may reveal my health. The service stores account-linked data and is not end-to-end encrypted. My diary cloud permission is a separate choice; neither permission requires the other. Local health tracking permission is required for both. Guest records are not automatically uploaded. This permission does not authorize AI, advertisements, billing or sharing with public food databases.",
+  "sections": [
+    {
+      "title": "Additional information",
+      "blocks": [
+        {
+          "type": "para",
+          "text": "I can refuse or withdraw progress permission at any time in Account and privacy without withdrawing local tracking or diary cloud permission. The app stops progress network processing locally when I withdraw; while offline the withdrawal remains pending until the server confirms it. A new explicit choice may be required when the approved notice or processing approval changes, I withdraw and regrant local health permission, or my account lifecycle changes. Withdrawal is not deletion. I can independently request access, correction or permanent cloud progress erasure, which removes active progress records and prevents automatic re-upload without deleting diary records or device copies. Backup and legal consent evidence may remain for justified limited periods. Full account deletion, local erasure and previously saved exports are separate. Contact caloriekitchenapp@gmail.com for help, access or deletion without new consent or purchase."
+        }
+      ]
+    }
+  ]
+}
